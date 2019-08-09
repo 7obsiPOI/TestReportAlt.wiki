@@ -1,4 +1,4 @@
-# Welcome to the TestReportAlt wiki!
+# Welcome to the Nadin TestReport wiki!
 
 ## This is a Tool to generate Test Reports for Nadin.
 
